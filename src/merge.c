@@ -59,8 +59,11 @@ void merge_sort(int *array, int start, int end) {
     free(right);
 }
 
+#define SIZE 30
+
 int main(int argc, char **argv) {
     int *array = (int *)malloc(sizeof(int) * (argc - 1));
+    int test[SIZE];
 
     for (int i = 1; i < argc; ++i) {
         array[i - 1] = atoi(argv[i]);
